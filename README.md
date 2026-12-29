@@ -4,6 +4,8 @@ A plugin for Claude. It reviews your own Shopify store's catalog with the Commer
 It finds variants priced below unit cost, margins under your margin floor, compare-at prices below the selling price, variants with no sellable stock, and missing prices or costs.
 It can also work out what a price or cost change would do. That is arithmetic, not a forecast.
 
+Commerce Index website: https://commerceindex.com
+
 ## What it brings
 
 - The Commerce Index connector: https://commerceindex.com/api/connector/mcp
