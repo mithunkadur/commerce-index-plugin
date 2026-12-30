@@ -19,9 +19,9 @@ Commerce Index website: https://commerceindex.com
 - Commerce Index keeps the list of connections: the store, a coded form of the staff member's Shopify id, the assistant's name and host, whether costs are included, and dates. It keeps its own sign-in tokens and access keys only as hashes. It also keeps one Shopify token per store, encrypted.
 - Commerce Index keeps no products, prices, costs, stock figures, questions or answers.
 
-## How to connect
+## Signing in
 
-1. Add the connector. A sign-in window opens and shows a code.
+1. The first time, a sign-in window opens and shows a code.
 2. In Shopify admin, open the Commerce Index app and choose "Connect an assistant".
 3. Type the code there and approve.
 
@@ -29,7 +29,7 @@ You never type your store address. Do not paste the code into the chat.
 
 ## Requirements
 
-- The Commerce Index app installed on your Shopify store.
+- The Commerce Index app on your Shopify store.
 - A staff account that can open the app. To see margins, it must be able to view product costs.
 
 ## Support and privacy
